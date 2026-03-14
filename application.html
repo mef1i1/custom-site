@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мои заявки | ТаможСервис</title>
+    <title>Мои заявки | Navex</title>
     <link rel="stylesheet" href="application.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -322,6 +322,1106 @@
     height: 32px;
     flex-shrink: 0;
 }
+
+               /* Стили для секции отслеживания */
+        .tracking-section {
+            background: linear-gradient(135deg, #f8faff 0%, #f0f5ff 100%);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 1px solid rgba(41, 128, 185, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 40, 104, 0.05);
+        }
+
+        .tracking-header {
+            margin-bottom: 25px;
+        }
+
+        .tracking-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .tracking-title i {
+            color: #2980b9;
+            font-size: 1.5rem;
+        }
+
+        .tracking-subtitle {
+            color: #666;
+            font-size: 0.95rem;
+            margin-left: 37px;
+        }
+
+        .tracking-search {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(41, 128, 185, 0.2);
+        }
+
+        .tracking-input-group {
+            flex: 1;
+            position: relative;
+        }
+
+        .tracking-input-icon {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #2980b9;
+            font-size: 1rem;
+            opacity: 0.7;
+        }
+
+        .tracking-input {
+            width: 100%;
+            padding: 16px 20px 16px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background: transparent;
+            outline: none;
+            color: #2c3e50;
+        }
+
+        .tracking-input::placeholder {
+            color: #999;
+            font-weight: 300;
+        }
+
+        .tracking-btn {
+            background: linear-gradient(135deg, #2980b9, #354b62);
+            color: white;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .tracking-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(41, 128, 185, 0.3);
+        }
+
+        .tracking-btn i {
+            font-size: 1rem;
+        }
+
+        .tracking-result {
+            margin-top: 25px;
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(41, 128, 185, 0.1);
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+                /* Стили для специализированного отслеживания */
+        .tracking-section-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f7ff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tracking-section-title i {
+            color: #2980b9;
+            font-size: 1.2rem;
+        }
+
+        .service-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .service-badge.customs {
+            background: #e8f4fd;
+            color: #2980b9;
+        }
+
+        .service-badge.certification {
+            background: #e8f8f0;
+            color: #27ae60;
+        }
+
+        .service-badge.declaration {
+            background: #fef5e7;
+            color: #f39c12;
+        }
+
+        .service-badge.logistics {
+            background: #e8eaf6;
+            color: #5c6bc0;
+        }
+
+        .service-badge.consulting {
+            background: #f3e5f5;
+            color: #9b59b6;
+        }
+
+        /* Стили для логистики */
+        .tracking-logistics {
+            background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(41, 128, 185, 0.1);
+        }
+
+        .logistics-current-location {
+            margin-bottom: 30px;
+        }
+
+        .location-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: linear-gradient(135deg, #2c3e50, #2980b9);
+            padding: 20px;
+            border-radius: 16px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .location-card.pulse::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                to right,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.1) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            transform: rotate(30deg);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) rotate(30deg); }
+            20% { transform: translateX(100%) rotate(30deg); }
+            100% { transform: translateX(100%) rotate(30deg); }
+        }
+
+        .location-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+        .location-info {
+            flex: 1;
+        }
+
+        .location-status {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .location-city {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .live-badge {
+            background: #e74c3c;
+            color: white;
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 12px;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .location-detail {
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .location-date {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .logistics-timeline {
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .timeline-route {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline-route::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #2980b9, #2c3e50);
+        }
+
+        .route-point {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .route-point:last-child {
+            margin-bottom: 0;
+        }
+
+        .route-point.completed .route-point-marker {
+            background: #27ae60;
+            border-color: #27ae60;
+        }
+
+        .route-point-marker {
+            width: 30px;
+            height: 30px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 0.9rem;
+            z-index: 1;
+        }
+
+        .route-point.completed .route-point-marker {
+            background: #27ae60;
+            border-color: #27ae60;
+            color: white;
+        }
+
+        .route-point-content {
+            flex: 1;
+            padding-bottom: 15px;
+        }
+
+        .route-city {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .route-status {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .route-date {
+            color: #999;
+            font-size: 0.85rem;
+        }
+
+        .logistics-details {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .detail-row {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .detail-label {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .detail-value {
+            font-weight: 600;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .detail-value.highlight {
+            color: #2980b9;
+            font-size: 1.1rem;
+        }
+
+        /* Стили для таможни */
+        .tracking-customs {
+            background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .customs-progress {
+            margin: 20px 0;
+        }
+
+        .customs-stage {
+            display: flex;
+            gap: 15px;
+            padding: 10px 0;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .customs-stage:last-child {
+            border-bottom: none;
+        }
+
+        .customs-stage.completed {
+            opacity: 0.8;
+        }
+
+        .customs-stage.completed .stage-icon {
+            color: #27ae60;
+        }
+
+        .customs-stage.active .stage-icon {
+            color: #2980b9;
+        }
+
+        .stage-icon {
+            width: 30px;
+            color: #bdc3c7;
+        }
+
+        .stage-content {
+            flex: 1;
+        }
+
+        .stage-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .stage-comment {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 4px;
+        }
+
+        .stage-date {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        .customs-info {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .info-card i {
+            font-size: 1.5rem;
+            color: #2980b9;
+            margin-bottom: 10px;
+        }
+
+        .info-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        /* Стили для сертификации */
+        .tracking-certification {
+            background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .certification-docs {
+            display: grid;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .doc-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-left: 4px solid #ddd;
+        }
+
+        .doc-item.completed {
+            border-left-color: #27ae60;
+            background: #e8f8f0;
+        }
+
+        .doc-item.in-progress {
+            border-left-color: #2980b9;
+            background: #e8f4fd;
+        }
+
+        .doc-icon {
+            width: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        .doc-item.completed .doc-icon {
+            color: #27ae60;
+        }
+
+        .doc-item.in-progress .doc-icon {
+            color: #2980b9;
+        }
+
+        .doc-name {
+            flex: 1;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .doc-status {
+            font-size: 0.85rem;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: white;
+        }
+
+        .certification-details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .detail-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .detail-card-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .detail-card-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        /* Стили для декларирования */
+        .tracking-declaration {
+            background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .declaration-progress-bar {
+            display: flex;
+            justify-content: space-between;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .declaration-progress-bar::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #ecf0f1;
+            z-index: 1;
+        }
+
+        .progress-step {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            flex: 1;
+        }
+
+        .step-icon {
+            width: 30px;
+            height: 30px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            font-weight: 600;
+            color: #666;
+        }
+
+        .progress-step.completed .step-icon {
+            background: #27ae60;
+            border-color: #27ae60;
+            color: white;
+        }
+
+        .progress-step.active .step-icon {
+            background: #2980b9;
+            border-color: #2980b9;
+            color: white;
+            animation: pulse 1s infinite;
+        }
+
+        .step-label {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .doc-check-list {
+            display: grid;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .doc-check-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .doc-check-item.completed {
+            color: #27ae60;
+        }
+
+        .doc-check-item.in-progress {
+            color: #2980b9;
+        }
+
+        /* Стили для консультаций */
+        .tracking-consulting {
+            background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .meeting-item {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .meeting-item.completed {
+            opacity: 0.8;
+        }
+
+        .meeting-item.in-progress {
+            background: #e8f4fd;
+            border-left: 4px solid #2980b9;
+        }
+
+        .meeting-icon {
+            width: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        .meeting-item.completed .meeting-icon {
+            color: #27ae60;
+        }
+
+        .meeting-item.in-progress .meeting-icon {
+            color: #2980b9;
+        }
+
+        .meeting-topic {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .meeting-datetime {
+            font-size: 0.85rem;
+            color: #666;
+            display: flex;
+            gap: 15px;
+        }
+
+        .consulting-contacts {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .contact-person {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .contact-person i {
+            font-size: 1.5rem;
+            color: #2980b9;
+        }
+
+        .contact-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 4px;
+        }
+
+        .contact-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        @media (max-width: 768px) {
+            .customs-info,
+            .certification-details,
+            .logistics-details,
+            .consulting-contacts {
+                grid-template-columns: 1fr;
+            }
+            
+            .location-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .route-point {
+                flex-direction: column;
+            }
+        }
+
+        .tracking-result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f7ff;
+        }
+
+        .tracking-result-title {
+            font-size: 1.2rem;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tracking-result-title i {
+            color: #27ae60;
+        }
+
+        .tracking-result-close {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            color: #999;
+            cursor: pointer;
+            padding: 5px;
+            transition: all 0.3s;
+        }
+
+        .tracking-result-close:hover {
+            color: #e74c3c;
+            transform: rotate(90deg);
+        }
+
+        .tracking-not-found {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .tracking-not-found-icon {
+            font-size: 4rem;
+            color: #e74c3c;
+            margin-bottom: 20px;
+            animation: shake 0.5s ease;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        .tracking-not-found-title {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .tracking-not-found-text {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .tracking-help {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #f8f9fa;
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: #2980b9;
+            font-size: 0.95rem;
+        }
+
+        .tracking-found-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .tracking-found-badge {
+            background: #27ae60;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-right: 15px;
+        }
+
+        .tracking-found-number {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .tracking-found-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: #f8faff;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+        }
+
+        .tracking-info-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .tracking-info-label i {
+            color: #2980b9;
+            font-size: 0.9rem;
+        }
+
+        .tracking-info-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .priority-high .priority-dot {
+            background: #e74c3c;
+        }
+
+        .priority-medium .priority-dot {
+            background: #f39c12;
+        }
+
+        .priority-low .priority-dot {
+            background: #27ae60;
+        }
+
+        .priority-urgent .priority-dot {
+            background: #c0392b;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.7; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .priority-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .tracking-progress {
+            margin-bottom: 25px;
+        }
+
+        .tracking-progress-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .tracking-progress-bar {
+            height: 10px;
+            background: #ecf0f1;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .tracking-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #2980b9, #2c3e50);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        .tracking-current-status {
+            display: flex;
+            gap: 20px;
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            border-left: 4px solid #2980b9;
+        }
+
+        .tracking-current-status-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .tracking-current-status-icon.new {
+            background: #e8f4fd;
+            color: #3498db;
+        }
+
+        .tracking-current-status-icon.processing {
+            background: #fef5e7;
+            color: #f39c12;
+        }
+
+        .tracking-current-status-icon.completed {
+            background: #e8f8f0;
+            color: #27ae60;
+        }
+
+        .tracking-current-status-icon.cancelled {
+            background: #fbe9e7;
+            color: #e74c3c;
+        }
+
+        .tracking-current-status-content {
+            flex: 1;
+        }
+
+        .tracking-current-status-title {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+
+        .tracking-current-status-text {
+            color: #666;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .tracking-current-status-time {
+            font-size: 0.85rem;
+            color: #999;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .tracking-contractor {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #ecf0f1;
+            margin-bottom: 25px;
+        }
+
+        .tracking-contractor-avatar img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .tracking-contractor-name {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .tracking-contractor-role {
+            font-size: 0.9rem;
+            color: #2980b9;
+            margin-bottom: 4px;
+        }
+
+        .tracking-contractor-company {
+            font-size: 0.85rem;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .tracking-actions {
+            text-align: center;
+        }
+
+        .tracking-action-btn {
+            background: linear-gradient(135deg, #2980b9, #2c3e50);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tracking-action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(41, 128, 185, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .tracking-search {
+                flex-direction: column;
+                border-radius: 20px;
+                padding: 20px;
+            }
+            
+            .tracking-btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .tracking-found-header {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+            
+            .tracking-current-status {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            
+        }
     </style>
 </head>
 <body>
@@ -330,7 +1430,7 @@
         <div class="container header-container">
            <div class="logo">
             <img src="logo_icon.svg" alt="ТаможСервис" width="32" height="32">
-            Тамож<span>Сервис</span>
+            Navex
         </div>
         <button class="mobile-menu-btn" id="mobileMenuBtn">
                 <i class="fas fa-bars"></i>
@@ -445,11 +1545,56 @@
                     </div>
                 </div>
 
+                <!-- Секция отслеживания -->
+                <div class="tracking-section">
+                    <div class="tracking-header">
+                        <div class="tracking-title">
+                            <i class="fas fa-search-location"></i>
+                            <span>Отслеживание заявки</span>
+                        </div>
+                        <div class="tracking-subtitle">
+                            Введите номер заявки для отслеживания статуса груза или услуги
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-search">
+                        <div class="tracking-input-group">
+                            <i class="fas fa-hashtag tracking-input-icon"></i>
+                            <input 
+                                type="text" 
+                                class="tracking-input" 
+                                id="trackingNumber" 
+                                placeholder="Например: REQ-2024-001"
+                                value=""
+                            >
+                        </div>
+                        <button class="tracking-btn" id="trackingBtn">
+                            <i class="fas fa-search"></i>
+                            Отследить
+                        </button>
+                    </div>
+
+                    <!-- Результаты отслеживания (изначально скрыты) -->
+                    <div class="tracking-result" id="trackingResult" style="display: none;">
+                        <div class="tracking-result-header">
+                            <h4 class="tracking-result-title">
+                                <i class="fas fa-clipboard-check"></i>
+                                Результат поиска
+                            </h4>
+                            <button class="tracking-result-close" id="closeTrackingResult">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div id="trackingContent">
+                            <!-- Динамически заполняется через JS -->
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Список заявок -->
                 <div id="requestsList">
                     <!-- Динамически заполняется через JS -->
                 </div>
-            </div>
         </section>
 
         <!-- Детальная страница заявки -->
@@ -550,7 +1695,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-column">
-                    <h3>ТаможСервис</h3>
+                    <h3>Navex</h3>
                     <p>Профессиональное таможенное оформление грузов из Китая, Беларуси и России. Полное сопровождение "под ключ".</p>
                 </div>
                 <div class="footer-column">
@@ -568,7 +1713,7 @@
                 <div class="footer-column">
                     <h3>Контакты</h3>
                     <ul class="footer-links">
-                        <li><i class="fas fa-phone-alt"></i> +7 (333) 335-33-33</li>
+                        <li><i class="fas fa-phone-alt"></i> +7 (985) 620-35-06</li>
                         <li><i class="fas fa-map-marker-alt"></i> Москва, Павелецкая площадь, 3</li>
                         <li><i class="fas fa-envelope"></i> info@company.ru</li>
                         <li><i class="fas fa-clock"></i> Пн-Пт 9:00-19:00 (МСК)</li>
@@ -576,7 +1721,7 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 ТаможСервис. Все права защищены.</p>
+                <p>&copy; 2026 Navex. Все права защищены.</p>
             </div>
         </div>
     </footer>
@@ -606,7 +1751,7 @@
                 contractor: {
                     name: 'Иванов Алексей Петрович',
                     role: 'Старший таможенный брокер',
-                    company: 'ТаможСервис',
+                    company: 'Navex',
                     avatar: 'https://ui-avatars.com/api/?name=Иванов+Алексей&background=2980b9&color=fff'
                 },
                 createdAt: '2024-01-15T10:30:00',
@@ -634,7 +1779,7 @@
                 contractor: {
                     name: 'Петрова Елена Сергеевна',
                     role: 'Менеджер по сертификации',
-                    company: 'ТаможСервис',
+                    company: 'Navex',
                     avatar: 'https://ui-avatars.com/api/?name=Петрова+Елена&background=2980b9&color=fff'
                 },
                 createdAt: '2024-01-20T15:45:00',
@@ -661,7 +1806,7 @@
                 contractor: {
                     name: 'Смирнов Дмитрий Владимирович',
                     role: 'Специалист по декларированию',
-                    company: 'ТаможСервис',
+                    company: 'Navex',
                     avatar: 'https://ui-avatars.com/api/?name=Смирнов+Дмитрий&background=2980b9&color=fff'
                 },
                 createdAt: '2024-01-10T09:00:00',
@@ -690,7 +1835,7 @@
                 contractor: {
                     name: 'Козлов Андрей Игоревич',
                     role: 'Логист-международник',
-                    company: 'ТаможСервис',
+                    company: 'Navex',
                     avatar: 'https://ui-avatars.com/api/?name=Козлов+Андрей&background=2980b9&color=fff'
                 },
                 createdAt: '2024-01-05T11:20:00',
@@ -718,7 +1863,7 @@
                 contractor: {
                     name: 'Николаева Мария Андреевна',
                     role: 'Ведущий консультант',
-                    company: 'ТаможСервис',
+                    company: 'Navex',
                     avatar: 'https://ui-avatars.com/api/?name=Николаева+Мария&background=2980b9&color=fff'
                 },
                 createdAt: '2024-01-18T14:10:00',
@@ -742,6 +1887,7 @@
             loadRequests();
             setupEventListeners();
             setupUserMenu();
+            setupTracking();
             
             // Mobile menu toggle
             const mobileMenuBtn = document.getElementById('mobileMenuBtn');
@@ -1312,7 +2458,7 @@
                     contractor: {
                         name: 'Ожидает назначения',
                         role: '',
-                        company: 'ТаможСервис',
+                        company: 'Navex',
                         avatar: 'https://ui-avatars.com/api/?name=Ожидает+назначения&background=95a5a6&color=fff'
                     },
                     createdAt: new Date().toISOString(),
@@ -1470,6 +2616,563 @@
             renderStats(baseRequests);
             renderRequests(baseRequests);
         }
+
+                // ========== ФУНКЦИОНАЛ ОТСЛЕЖИВАНИЯ ==========
+        function setupTracking() {
+            const trackingBtn = document.getElementById('trackingBtn');
+            const trackingInput = document.getElementById('trackingNumber');
+            const trackingResult = document.getElementById('trackingResult');
+            const closeBtn = document.getElementById('closeTrackingResult');
+
+            if (trackingBtn) {
+                trackingBtn.addEventListener('click', function() {
+                    const requestNumber = trackingInput.value.trim();
+                    if (!requestNumber) {
+                        alert('Пожалуйста, введите номер заявки');
+                        return;
+                    }
+                    trackRequest(requestNumber);
+                });
+            }
+
+            if (trackingInput) {
+                trackingInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        const requestNumber = trackingInput.value.trim();
+                        if (!requestNumber) {
+                            alert('Пожалуйста, введите номер заявки');
+                            return;
+                        }
+                        trackRequest(requestNumber);
+                    }
+                });
+            }
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', function() {
+                    trackingResult.style.display = 'none';
+                    trackingInput.value = '';
+                });
+            }
+        }
+
+                function trackRequest(requestNumber) {
+            // Ищем заявку по номеру
+            const request = requests.find(r => r.id.toUpperCase() === requestNumber.toUpperCase());
+            const trackingResult = document.getElementById('trackingResult');
+            const trackingContent = document.getElementById('trackingContent');
+
+            if (!request) {
+                // Заявка не найдена
+                trackingContent.innerHTML = `
+                    <div class="tracking-not-found">
+                        <div class="tracking-not-found-icon">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <h4 class="tracking-not-found-title">Заявка не найдена</h4>
+                        <p class="tracking-not-found-text">
+                            Заявка с номером "${requestNumber}" не обнаружена.<br>
+                            Проверьте правильность ввода и попробуйте снова.
+                        </p>
+                        <div class="tracking-help">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Пример формата: REQ-2026-001</span>
+                        </div>
+                    </div>
+                `;
+            } else {
+                // Проверяем права доступа
+                if (currentUser.role !== 'admin' && request.userId !== currentUser.id) {
+                    trackingContent.innerHTML = `
+                        <div class="tracking-not-found">
+                            <div class="tracking-not-found-icon" style="color: #f39c12;">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <h4 class="tracking-not-found-title">Доступ ограничен</h4>
+                            <p class="tracking-not-found-text">
+                                Вы можете отслеживать только свои заявки.<br>
+                                Пожалуйста, авторизуйтесь под правильным аккаунтом.
+                            </p>
+                        </div>
+                    `;
+                } else {
+                    // Заявка найдена - показываем подробную информацию с учетом типа услуги
+                    const lastEvent = request.timeline[request.timeline.length - 1];
+                    const progress = getProgressPercent(request.status);
+                    
+                    // Получаем специализированный контент в зависимости от услуги
+                    const serviceSpecificContent = getServiceSpecificTracking(request);
+                    
+                    trackingContent.innerHTML = `
+                        <div class="tracking-found">
+                            <div class="tracking-found-header">
+                                <div>
+                                    <span class="tracking-found-badge">Найдено</span>
+                                    <span class="tracking-found-number">${request.id}</span>
+                                </div>
+                                <span class="status-badge ${request.status}">
+                                    <i class="fas ${getStatusIcon(request.status)}"></i>
+                                    ${request.statusName}
+                                </span>
+                            </div>
+
+                            <div class="tracking-found-info">
+                                <div class="tracking-info-item">
+                                    <div class="tracking-info-label">
+                                        <i class="fas fa-box"></i>
+                                        Название заявки
+                                    </div>
+                                    <div class="tracking-info-value">${request.name}</div>
+                                </div>
+                                <div class="tracking-info-item">
+                                    <div class="tracking-info-label">
+                                        <i class="fas fa-tag"></i>
+                                        Услуга
+                                    </div>
+                                    <div class="tracking-info-value">
+                                        <span class="service-badge ${request.service}">
+                                            <i class="fas ${getServiceIcon(request.service)}"></i>
+                                            ${request.serviceName}
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="tracking-info-item">
+                                    <div class="tracking-info-label">
+                                        <i class="fas fa-flag"></i>
+                                        Приоритет
+                                    </div>
+                                    <div class="tracking-info-value priority-${request.priority}">
+                                        <span class="priority-dot"></span>
+                                        ${request.priorityName}
+                                    </div>
+                                </div>
+                                <div class="tracking-info-item">
+                                    <div class="tracking-info-label">
+                                        <i class="fas fa-calendar"></i>
+                                        Дата создания
+                                    </div>
+                                    <div class="tracking-info-value">${formatDate(request.createdAt)}</div>
+                                </div>
+                            </div>
+
+                            <!-- Специализированный контент в зависимости от услуги -->
+                            ${serviceSpecificContent}
+
+                            <div class="tracking-progress">
+                                <div class="tracking-progress-header">
+                                    <span>Прогресс выполнения</span>
+                                    <span>${progress}%</span>
+                                </div>
+                                <div class="tracking-progress-bar">
+                                    <div class="tracking-progress-fill" style="width: ${progress}%"></div>
+                                </div>
+                            </div>
+
+                            <div class="tracking-current-status">
+                                <div class="tracking-current-status-icon ${request.status}">
+                                    <i class="fas ${getStatusIcon(request.status)}"></i>
+                                </div>
+                                <div class="tracking-current-status-content">
+                                    <div class="tracking-current-status-title">
+                                        Текущий статус: <strong>${request.statusName}</strong>
+                                    </div>
+                                    <div class="tracking-current-status-text">
+                                        ${lastEvent ? lastEvent.comment : 'Ожидание обновлений'}
+                                    </div>
+                                    <div class="tracking-current-status-time">
+                                        <i class="far fa-clock"></i>
+                                        Обновлено: ${lastEvent ? formatDateTime(lastEvent.date) : ''}
+                                    </div>
+                                </div>
+                            </div>
+
+                            ${request.contractor && request.contractor.name !== 'Ожидает назначения' ? `
+                                <div class="tracking-contractor">
+                                    <div class="tracking-contractor-avatar">
+                                        <img src="${request.contractor.avatar}" alt="${request.contractor.name}">
+                                    </div>
+                                    <div class="tracking-contractor-info">
+                                        <div class="tracking-contractor-name">${request.contractor.name}</div>
+                                        <div class="tracking-contractor-role">${request.contractor.role}</div>
+                                        <div class="tracking-contractor-company">
+                                            <i class="fas fa-building"></i> ${request.contractor.company}
+                                        </div>
+                                    </div>
+                                </div>
+                            ` : ''}
+
+                            <div class="tracking-actions">
+                                <button class="tracking-action-btn" onclick="showRequestDetail('${request.id}')">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Перейти к заявке
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }
+            }
+
+            trackingResult.style.display = 'block';
+            trackingResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function getServiceIcon(service) {
+            switch(service) {
+                case 'customs': return 'fa-file-contract';
+                case 'certification': return 'fa-certificate';
+                case 'declaration': return 'fa-file-alt';
+                case 'logistics': return 'fa-truck';
+                case 'consulting': return 'fa-headset';
+                default: return 'fa-clipboard-list';
+            }
+        }
+
+        function getServiceSpecificTracking(request) {
+            const status = request.status;
+            const isInProgress = status !== 'completed' && status !== 'cancelled';
+            
+            switch(request.service) {
+                case 'logistics':
+                    return getLogisticsTracking(request, isInProgress);
+                case 'customs':
+                    return getCustomsTracking(request, isInProgress);
+                case 'certification':
+                    return getCertificationTracking(request, isInProgress);
+                case 'declaration':
+                    return getDeclarationTracking(request, isInProgress);
+                case 'consulting':
+                    return getConsultingTracking(request, isInProgress);
+                default:
+                    return '';
+            }
+        }
+
+        function getLogisticsTracking(request, isInProgress) {
+            // Генерация случайных данных для демонстрации
+            const locations = [
+                { city: 'Шанхай', country: 'Китай', date: '2026-01-20', status: 'Отправка со склада' },
+                { city: 'Нинбо', country: 'Китай', date: '2026-01-22', status: 'Прибытие в порт' },
+                { city: 'Транзит', country: 'Тихий океан', date: '2026-01-25', status: 'Морская перевозка' },
+                { city: 'Владивосток', country: 'Россия', date: '2026-01-28', status: 'Прибытие в порт' },
+                { city: 'Владивосток', country: 'Россия', date: '2026-01-29', status: 'Таможенное оформление' },
+                { city: 'Москва', country: 'Россия', date: '2026-02-01', status: 'Доставка на склад' }
+            ];
+
+            // Определяем текущую локацию на основе статуса
+            let currentLocation = locations[0];
+            let progressLocations = [];
+            
+            if (request.status === 'new') {
+                currentLocation = locations[0];
+                progressLocations = locations.slice(0, 2);
+            } else if (request.status === 'processing') {
+                currentLocation = locations[3];
+                progressLocations = locations.slice(0, 4);
+            } else if (request.status === 'completed') {
+                currentLocation = locations[5];
+                progressLocations = locations;
+            }
+
+            return `
+                <div class="tracking-logistics">
+                    <div class="tracking-section-title">
+                        <i class="fas fa-map-marked-alt"></i>
+                        Отслеживание груза
+                    </div>
+                    
+                    <div class="logistics-current-location">
+                        <div class="location-card ${isInProgress ? 'pulse' : ''}">
+                            <div class="location-icon">
+                                <i class="fas ${isInProgress ? 'fa-truck' : 'fa-check-circle'}"></i>
+                            </div>
+                            <div class="location-info">
+                                <div class="location-status">${isInProgress ? 'Текущее местоположение' : 'Конечный пункт'}</div>
+                                <div class="location-city">
+                                    ${currentLocation.city}, ${currentLocation.country}
+                                    ${isInProgress ? '<span class="live-badge">LIVE</span>' : ''}
+                                </div>
+                                <div class="location-detail">${currentLocation.status}</div>
+                                <div class="location-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    ${currentLocation.date}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="logistics-timeline">
+                        <div class="timeline-route">
+                            ${locations.map((loc, index) => `
+                                <div class="route-point ${index <= locations.indexOf(currentLocation) ? 'completed' : ''}">
+                                    <div class="route-point-marker">
+                                        <i class="fas ${index === 0 ? 'fa-warehouse' : 
+                                                            index === locations.length - 1 ? 'fa-flag-checkered' : 
+                                                            'fa-circle'}"></i>
+                                    </div>
+                                    <div class="route-point-content">
+                                        <div class="route-city">${loc.city}</div>
+                                        <div class="route-status">${loc.status}</div>
+                                        <div class="route-date">${loc.date}</div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="logistics-details">
+                        <div class="detail-row">
+                            <div class="detail-label">Транспорт:</div>
+                            <div class="detail-value">
+                                <i class="fas fa-ship"></i> Морской контейнер
+                            </div>
+                        </div>
+                        <div class="detail-row">
+                            <div class="detail-label">Номер контейнера:</div>
+                            <div class="detail-value">NXCU ${Math.floor(100000 + Math.random() * 900000)}</div>
+                        </div>
+                        <div class="detail-row">
+                            <div class="detail-label">Вес груза:</div>
+                            <div class="detail-value">${Math.floor(1000 + Math.random() * 2000)} кг</div>
+                        </div>
+                        <div class="detail-row">
+                            <div class="detail-label">Объем:</div>
+                            <div class="detail-value">${Math.floor(10 + Math.random() * 30)} м³</div>
+                        </div>
+                        <div class="detail-row">
+                            <div class="detail-label">ETA:</div>
+                            <div class="detail-value highlight">${formatDate(request.deadline || '2024-02-05')}</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getCustomsTracking(request, isInProgress) {
+            const stages = [
+                { name: 'Подача декларации', status: 'completed', date: '2026-01-20', comment: 'Декларация подана' },
+                { name: 'Проверка документов', status: request.status === 'new' ? 'pending' : 'completed', date: '2026-01-22', comment: 'Документы на проверке' },
+                { name: 'Таможенный досмотр', status: request.status === 'processing' ? 'active' : 'pending', date: '2026-01-25', comment: 'Ожидание досмотра' },
+                { name: 'Расчет пошлин', status: 'pending', date: '2026-01-27', comment: 'Ожидание расчета' },
+                { name: 'Оплата', status: 'pending', date: '2026-01-28', comment: 'Ожидание оплаты' },
+                { name: 'Выпуск товара', status: request.status === 'completed' ? 'completed' : 'pending', date: '2026-01-30', comment: 'Товар выпущен' }
+            ];
+
+            return `
+                <div class="tracking-customs">
+                    <div class="tracking-section-title">
+                        <i class="fas fa-file-signature"></i>
+                        Таможенное оформление
+                    </div>
+
+                    <div class="customs-progress">
+                        ${stages.map((stage, index) => `
+                            <div class="customs-stage ${stage.status}">
+                                <div class="stage-icon">
+                                    <i class="fas ${stage.status === 'completed' ? 'fa-check-circle' : 
+                                                       stage.status === 'active' ? 'fa-spinner fa-pulse' : 
+                                                       'fa-circle'}"></i>
+                                </div>
+                                <div class="stage-content">
+                                    <div class="stage-name">${stage.name}</div>
+                                    <div class="stage-comment">${stage.comment}</div>
+                                    <div class="stage-date">${stage.date}</div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="customs-info">
+                        <div class="info-card">
+                            <i class="fas fa-file-pdf"></i>
+                            <div>
+                                <div class="info-label">Номер декларации</div>
+                                <div class="info-value">${Math.random().toString(36).substring(2, 15).toUpperCase()}</div>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-calculator"></i>
+                            <div>
+                                <div class="info-label">Сумма пошлин</div>
+                                <div class="info-value">${(Math.random() * 5000 + 1000).toFixed(2)} $</div>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <div class="info-label">Срок оформления</div>
+                                <div class="info-value">${Math.floor(3 + Math.random() * 5)} дней</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getCertificationTracking(request, isInProgress) {
+            const documents = [
+                { name: 'Заявление на сертификацию', status: 'completed' },
+                { name: 'Техническая документация', status: 'completed' },
+                { name: 'Протокол испытаний', status: request.status === 'processing' ? 'in-progress' : 'pending' },
+                { name: 'Сертификат соответствия', status: request.status === 'completed' ? 'completed' : 'pending' }
+            ];
+
+            return `
+                <div class="tracking-certification">
+                    <div class="tracking-section-title">
+                        <i class="fas fa-certificate"></i>
+                        Сертификация продукции
+                    </div>
+
+                    <div class="certification-docs">
+                        ${documents.map(doc => `
+                            <div class="doc-item ${doc.status}">
+                                <div class="doc-icon">
+                                    <i class="fas ${doc.status === 'completed' ? 'fa-check-circle' : 
+                                                       doc.status === 'in-progress' ? 'fa-spinner fa-pulse' : 
+                                                       'fa-file'}"></i>
+                                </div>
+                                <div class="doc-name">${doc.name}</div>
+                                <div class="doc-status">${doc.status === 'completed' ? 'Готово' : 
+                                                         doc.status === 'in-progress' ? 'В процессе' : 
+                                                         'Ожидание'}</div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="certification-details">
+                        <div class="detail-card">
+                            <div class="detail-card-label">Орган по сертификации</div>
+                            <div class="detail-card-value">ООО "Стандарт Тест"</div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-card-label">Номер сертификата</div>
+                            <div class="detail-card-value">RU.CN.${Math.floor(10000 + Math.random() * 90000)}</div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-card-label">Срок действия</div>
+                            <div class="detail-card-value">1 год</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getDeclarationTracking(request, isInProgress) {
+            return `
+                <div class="tracking-declaration">
+                    <div class="tracking-section-title">
+                        <i class="fas fa-file-alt"></i>
+                        Декларирование
+                    </div>
+
+                    <div class="declaration-status">
+                        <div class="declaration-progress-bar">
+                            <div class="progress-step ${request.status === 'new' ? 'active' : 'completed'}">
+                                <div class="step-icon">1</div>
+                                <div class="step-label">Создание</div>
+                            </div>
+                            <div class="progress-step ${request.status === 'processing' ? 'active' : request.status === 'completed' ? 'completed' : ''}">
+                                <div class="step-icon">2</div>
+                                <div class="step-label">Проверка</div>
+                            </div>
+                            <div class="progress-step ${request.status === 'completed' ? 'completed' : ''}">
+                                <div class="step-icon">3</div>
+                                <div class="step-label">Готово</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="declaration-docs">
+                        <h4>Необходимые документы:</h4>
+                        <div class="doc-check-list">
+                            <div class="doc-check-item completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Инвойс</span>
+                            </div>
+                            <div class="doc-check-item completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Упаковочный лист</span>
+                            </div>
+                            <div class="doc-check-item ${request.status === 'processing' ? 'in-progress' : ''}">
+                                <i class="fas ${request.status === 'processing' ? 'fa-spinner fa-pulse' : 'fa-clock'}"></i>
+                                <span>Транспортные документы</span>
+                            </div>
+                            <div class="doc-check-item ${request.status === 'completed' ? 'completed' : ''}">
+                                <i class="fas ${request.status === 'completed' ? 'fa-check-circle' : 'fa-clock'}"></i>
+                                <span>Сертификаты</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getConsultingTracking(request, isInProgress) {
+            const meetings = [
+                { date: '2026-01-20', time: '10:00', topic: 'Первичная консультация', status: 'completed' },
+                { date: '2026-01-22', time: '14:30', topic: 'Анализ документов', status: request.status === 'processing' ? 'in-progress' : 'pending' },
+                { date: '2026-01-25', time: '11:00', topic: 'Подготовка рекомендаций', status: 'pending' }
+            ];
+
+            return `
+                <div class="tracking-consulting">
+                    <div class="tracking-section-title">
+                        <i class="fas fa-headset"></i>
+                        Консультационное сопровождение
+                    </div>
+
+                    <div class="consulting-timeline">
+                        ${meetings.map(meeting => `
+                            <div class="meeting-item ${meeting.status}">
+                                <div class="meeting-icon">
+                                    <i class="fas ${meeting.status === 'completed' ? 'fa-check-circle' : 
+                                                       meeting.status === 'in-progress' ? 'fa-spinner fa-pulse' : 
+                                                       'fa-calendar'}"></i>
+                                </div>
+                                <div class="meeting-content">
+                                    <div class="meeting-topic">${meeting.topic}</div>
+                                    <div class="meeting-datetime">
+                                        <i class="far fa-calendar"></i> ${meeting.date}
+                                        <i class="far fa-clock"></i> ${meeting.time}
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="consulting-contacts">
+                        <div class="contact-person">
+                            <i class="fas fa-user-tie"></i>
+                            <div>
+                                <div class="contact-label">Ваш консультант</div>
+                                <div class="contact-value">${request.contractor.name}</div>
+                            </div>
+                        </div>
+                        <div class="contact-person">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <div class="contact-label">Телефон</div>
+                                <div class="contact-value">+7 (985) 620-35-06</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getProgressPercent(status) {
+            switch(status) {
+                case 'new': return 25;
+                case 'processing': return 60;
+                case 'completed': return 100;
+                case 'cancelled': return 100;
+                default: return 0;
+            }
+        }
+
+        // Добавьте вызов setupTracking() в DOMContentLoaded
+        // Найдите функцию DOMContentLoaded и добавьте туда вызов:
+        // setupTracking();
     </script>
 </body>
 </html>

@@ -554,4 +554,28 @@
             object-fit: cover;
             border: 3px solid #2980b9;
         }
+
+        .checkbox-group {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 8px; /* расстояние между чекбоксом и текстом */
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin: 0; /* убираем стандартные отступы */
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-text {
+    line-height: 1; /* выравниваем высоту строки */
+    font-size: 14px; /* подберите нужный размер */
+    user-select: none; /* запрещаем выделение текста */
+}
     
