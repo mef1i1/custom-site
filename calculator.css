@@ -266,6 +266,13 @@
             color: #666;
             font-size: 0.85rem;
         }
+
+        .calc-info {
+            text-align: left;
+            margin-top: 20px;
+            color: #7f8c8d;
+            font-size: 12px;
+        }
         
         .tnved-preview {
             background-color: #f0f8ff;
